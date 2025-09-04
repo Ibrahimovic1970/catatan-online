@@ -1,0 +1,8 @@
+.fade-up {
+    opacity: 1;
+    transform: translateY(-10px);
+}
+
+.parallax {
+    will-change: transform;
+}
